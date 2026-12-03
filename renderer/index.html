@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+  <title>Claude Browser</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="tabs"></div>
+  <div id="bar">
+    <button id="back" class="icon" title="Indietro">‹</button>
+    <button id="fwd" class="icon" title="Avanti">›</button>
+    <button id="reload" class="icon" title="Ricarica">↻</button>
+    <input id="url" type="text" spellcheck="false" autocomplete="off">
+    <button id="menuBtn" class="icon" title="Menu">⋯</button>
+  </div>
+  <div id="menu" hidden></div>
+  <main id="panel" hidden></main>
+  <script src="app.js"></script>
+</body>
+</html>
